@@ -1,0 +1,39 @@
+Separate local control on Linux amd64 with Composer 2.11.3
+Image composer@sha256:00c34bf107ea859ce808b598ac1edad6ad3879136fc4425c8c8ab3cfb45b1b83
+Same candidate ZIP and dependency fingerprint as check 151335139079
+Consumer 687d5dc173270743081430ffef879cb38a973bc4 plus only src/Messenger/Listener/ResetServicesListener.php from EonX 8d8c2fb85dd39ecbc5a9faf345907876fb4d776b
+vendor/bin/phpunit tests/Unit/src/Messenger/Listener/ResetServicesListenerTest.php
+
+COMMITKIN_PACKAGE {"artifact":"de4c64190ee32fc675cb06db39866ae2309818ad758b3ad7404067d8497fbeda","installed":"de4c64190ee32fc675cb06db39866ae2309818ad758b3ad7404067d8497fbeda","selected_version":"v8.1.14","dependencies":"9bb44ee347f6cb6c116866b38fafe34e2393f2394491d9bb0767dbfd63284a03"}
+COMMITKIN_TEST_START
+| PHPUnit 13.5.2 by Sebastian Bergmann and contributors.
+| 
+| Runtime:       PHP 8.5.13
+| Configuration: /work/phpunit.xml
+| 
+| .                                                                   1 / 1 (100%)
+| 
+| Time: 00:00.187, Memory: 40.50 MB
+| 
+| OK (1 test, 1 assertion)
+| PHP 8.5.13 on Linux x86_64
+| symfony/dependency-injection label=v8.1.14 reference=de4c64190ee32fc675cb06db39866ae2309818ad path=/work/vendor/symfony/dependency-injection
+| bref/symfony-messenger label=1.4.2 reference=9e6ac58a5c49cfc97ab659393a55260b816f521e path=/work/vendor/bref/symfony-messenger
+| phpunit/phpunit label=13.5.2 reference=5fc75256d15540c8f5d5400e0959ddda7054c582 path=/work/vendor/phpunit/phpunit
+| Symfony kernel 8.1.0-DEV
+| loaded /work/tests/Unit/src/Messenger/Listener/ResetServicesListenerTest.php sha256=fbc8584104bdac5d076f430f7f4e28366ee0e8f7472b514037c6d2a7433bed5b
+| loaded /work/tests/Stub/Kernel/FrameworkKernelStub.php sha256=a964d950714fda2d818cdab7cebfd4868f089f996132ddb5c0de62154e9cec79
+| loaded /work/vendor/symfony/dependency-injection/replay/HttpKernel/Kernel.php sha256=ce64d7a097e4c145793890147075083e63a2309cb4e3e242522fb4ce263b3dfb
+| loaded /work/vendor/bref/symfony-messenger/src/BrefMessengerBundle.php sha256=155ffd803f1f238f967547b2e63d92a64f368bf21272e2857f0b481fba8dc67d
+| loaded /work/vendor/symfony/dependency-injection/replay/FrameworkBundle/FrameworkBundle.php sha256=509b38b337d13ca951087577bcffc74c3d73d49adc0b607a03451b1720c2db39
+| loaded /work/bundle/EasyServerlessBundle.php sha256=cf5cfecd31d99c367873889ea9901bbb8e36fe3fd8c174ce2937f25bbaf25ec9
+| loaded /work/vendor/symfony/dependency-injection/ContainerBuilder.php sha256=6e685cea1bf8732ad6313d1f02ce2eb7ae41d1de3419cf560b3d92ef0d6f2f2d
+| loaded /work/tests/Fixture/config/framework_test.php sha256=5308b314466f08cc01b0182828eb3c1f7c60c42435d6f5df5b13cfbd045fd72e
+| loaded /work/vendor/symfony/dependency-injection/Kernel/Resources/config/services.php sha256=06968c07a6b72b9f8ba0c38427dc9e880b8617f65d288b82b62eca1ff6fd3855
+| loaded /work/vendor/symfony/dependency-injection/replay/FrameworkBundle/Resources/config/services.php sha256=80007090a95ba55fc6e3ad8718dabbb03501229c9a905f461c63d2b9db65a81e
+| loaded /work/vendor/symfony/dependency-injection/replay/Messenger/MessageBusInterface.php sha256=c80fc577ff2e73b13bd5d7c2ead7325e5882c6d9ef1ffecca958150f1843119f
+| loaded /work/src/Messenger/Listener/ResetServicesListener.php sha256=e68c87510979775891963e6a4a37f0067b6d848041475af7fdcb71264c97eff0
+| loaded /work/vendor/symfony/dependency-injection/replay/Messenger/MessageBus.php sha256=9331ba6c94fd2696cac4eb680af0dad33454c37983bbfee31cbc8d5d68f4f7cd
+| loaded /work/vendor/symfony/dependency-injection/replay/Messenger/Transport/Serialization/SerializerInterface.php sha256=db3b565443a40148366f6ce3ee51f36c3db58dc2fecebaa7d425d9e4cad0b5a8
+| loaded /work/vendor/symfony/dependency-injection/ServicesResetter.php sha256=42f6971fd6384bacb02e6a160f1d0533d2ecc36d6f6a7947c8a51b9b6ed8f9f9
+COMMITKIN_RESULTS {"passed":1,"failures":[]}

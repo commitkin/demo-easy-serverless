@@ -1,0 +1,20 @@
+diff --git a/packages/EasyServerless/src/Messenger/Listener/ResetServicesListener.php b/packages/EasyServerless/src/Messenger/Listener/ResetServicesListener.php
+index d3a5207..1f3f324 100644
+--- a/packages/EasyServerless/src/Messenger/Listener/ResetServicesListener.php
++++ b/packages/EasyServerless/src/Messenger/Listener/ResetServicesListener.php
+@@ -5,13 +5,13 @@ namespace EonX\EasyServerless\Messenger\Listener;
+ 
+ use EonX\EasyServerless\Messenger\Event\EnvelopeDispatchedEvent;
+ use Symfony\Component\EventDispatcher\Attribute\AsEventListener;
+-use Symfony\Component\HttpKernel\DependencyInjection\ServicesResetter;
++use Symfony\Contracts\Service\ResetInterface;
+ 
+ #[AsEventListener(priority: -1024)]
+ final readonly class ResetServicesListener
+ {
+     public function __construct(
+-        private ServicesResetter $servicesResetter,
++        private ResetInterface $servicesResetter,
+     ) {}
+ 
+     public function __invoke(EnvelopeDispatchedEvent $event): void

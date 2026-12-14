@@ -1,0 +1,142 @@
+Commitkin App 2043789, check 151335139079 on commitkin/demo-symfony#1
+Base bd066ec63e8ac0b7ebdfc6b48348a5f40b558f20
+Head 4ff735d2cce6d82dd99ebee260dfc9f69e47f2d9
+Proposed merge 7eda13242b9a6379507d0789bbbd1d81df18ad41
+Consumer commitkin/demo-easy-serverless 687d5dc173270743081430ffef879cb38a973bc4
+Execution 01a2723a-7e21-799f-b50b-f1cadf32c9be
+https://github.com/commitkin/demo-easy-serverless/actions/runs/49193877210
+Composer 2.11.3 on Linux amd64
+vendor/bin/phpunit tests/Unit/src/Messenger/Listener/ResetServicesListenerTest.php
+
+Base
+COMMITKIN_PACKAGE {"artifact":"19e48172c083e69942f9dc3652163f6893b068e6acc427574c871e07093e8d68","installed":"19e48172c083e69942f9dc3652163f6893b068e6acc427574c871e07093e8d68","selected_version":"v8.1.14","dependencies":"9bb44ee347f6cb6c116866b38fafe34e2393f2394491d9bb0767dbfd63284a03"}
+COMMITKIN_TEST_START
+| PHPUnit 13.5.2 by Sebastian Bergmann and contributors.
+| 
+| Runtime:       PHP 8.5.13
+| Configuration: /work/phpunit.xml
+| 
+| .                                                                   1 / 1 (100%)
+| 
+| Time: 00:00.203, Memory: 40.50 MB
+| 
+| OK (1 test, 1 assertion)
+| PHP 8.5.13 on Linux x86_64
+| symfony/dependency-injection label=v8.1.14 reference=19e48172c083e69942f9dc3652163f6893b068e6 path=/work/vendor/symfony/dependency-injection
+| bref/symfony-messenger label=1.4.2 reference=9e6ac58a5c49cfc97ab659393a55260b816f521e path=/work/vendor/bref/symfony-messenger
+| phpunit/phpunit label=13.5.2 reference=5fc75256d15540c8f5d5400e0959ddda7054c582 path=/work/vendor/phpunit/phpunit
+| Symfony kernel 8.1.0-DEV
+| loaded /work/tests/Unit/src/Messenger/Listener/ResetServicesListenerTest.php sha256=fbc8584104bdac5d076f430f7f4e28366ee0e8f7472b514037c6d2a7433bed5b
+| loaded /work/tests/Stub/Kernel/FrameworkKernelStub.php sha256=a964d950714fda2d818cdab7cebfd4868f089f996132ddb5c0de62154e9cec79
+| loaded /work/vendor/symfony/dependency-injection/replay/HttpKernel/Kernel.php sha256=ce64d7a097e4c145793890147075083e63a2309cb4e3e242522fb4ce263b3dfb
+| loaded /work/vendor/bref/symfony-messenger/src/BrefMessengerBundle.php sha256=155ffd803f1f238f967547b2e63d92a64f368bf21272e2857f0b481fba8dc67d
+| loaded /work/vendor/symfony/dependency-injection/replay/FrameworkBundle/FrameworkBundle.php sha256=619bcacf9de110fd712b96421c2635182f0a321d903ca840ca7341438e451ec9
+| loaded /work/bundle/EasyServerlessBundle.php sha256=cf5cfecd31d99c367873889ea9901bbb8e36fe3fd8c174ce2937f25bbaf25ec9
+| loaded /work/vendor/symfony/dependency-injection/ContainerBuilder.php sha256=a0c0941954bb73eabb10d0e34a25fefdbb9afe2970af5f6560cb1119899cc8be
+| loaded /work/tests/Fixture/config/framework_test.php sha256=5308b314466f08cc01b0182828eb3c1f7c60c42435d6f5df5b13cfbd045fd72e
+| loaded /work/vendor/symfony/dependency-injection/Kernel/Resources/config/services.php sha256=e9511b03e1aed68ac4a5bea9929ede067eb9d6e99f6f66b16d6b0ee2587f6150
+| loaded /work/vendor/symfony/dependency-injection/replay/FrameworkBundle/Resources/config/services.php sha256=12bb2048ee52a96a11306d4c11b5c5060256ca5f729228dc4f2886dd106bab5e
+| loaded /work/vendor/symfony/dependency-injection/replay/Messenger/MessageBusInterface.php sha256=c80fc577ff2e73b13bd5d7c2ead7325e5882c6d9ef1ffecca958150f1843119f
+| loaded /work/src/Messenger/Listener/ResetServicesListener.php sha256=3e5fccb103c35b000df03c641b1639ba42c723ec38a967fe5b034ccfde2d7a2d
+| loaded /work/vendor/symfony/dependency-injection/replay/Messenger/MessageBus.php sha256=9331ba6c94fd2696cac4eb680af0dad33454c37983bbfee31cbc8d5d68f4f7cd
+| loaded /work/vendor/symfony/dependency-injection/replay/Messenger/Transport/Serialization/SerializerInterface.php sha256=db3b565443a40148366f6ce3ee51f36c3db58dc2fecebaa7d425d9e4cad0b5a8
+| loaded /work/vendor/symfony/dependency-injection/replay/HttpKernel/DependencyInjection/ServicesResetter.php sha256=4adf3a77f6ec80cd39e953096a2e3489ffebe8d4a60d9298d25af1f9e30fe83e
+COMMITKIN_RESULTS {"passed":1,"failures":[]}
+
+Proposed merge
+COMMITKIN_PACKAGE {"artifact":"de4c64190ee32fc675cb06db39866ae2309818ad758b3ad7404067d8497fbeda","installed":"de4c64190ee32fc675cb06db39866ae2309818ad758b3ad7404067d8497fbeda","selected_version":"v8.1.14","dependencies":"9bb44ee347f6cb6c116866b38fafe34e2393f2394491d9bb0767dbfd63284a03"}
+COMMITKIN_TEST_START
+| PHPUnit 13.5.2 by Sebastian Bergmann and contributors.
+| 
+| Runtime:       PHP 8.5.13
+| Configuration: /work/phpunit.xml
+| 
+| E                                                                   1 / 1 (100%)
+| 
+| Time: 00:00.186, Memory: 40.50 MB
+| 
+| There was 1 error:
+| 
+| 1) EonX\EasyServerless\Tests\Unit\src\Messenger\Listener\ResetServicesListenerTest::testItResetsServicesWithFrameworkServicesResetter
+| TypeError: EonX\EasyServerless\Messenger\Listener\ResetServicesListener::__construct(): Argument #1 ($servicesResetter) must be of type Symfony\Component\HttpKernel\DependencyInjection\ServicesResetter, Symfony\Component\DependencyInjection\ServicesResetter given, called in /work/var/cache/test/ContainerBHLqoKM/getResetServicesListenerService.php on line 23
+| 
+| /work/src/Messenger/Listener/ResetServicesListener.php:14
+| /work/var/cache/test/ContainerBHLqoKM/getResetServicesListenerService.php:23
+| /work/var/cache/test/ContainerBHLqoKM/EonX_EasyServerless_Tests_Stub_Kernel_FrameworkKernelStubTestDebugContainer.php:141
+| /work/vendor/symfony/dependency-injection/Container.php:404
+| /work/vendor/symfony/dependency-injection/Argument/ServiceLocator.php:36
+| /work/vendor/symfony/dependency-injection/replay/FrameworkBundle/Test/TestContainer.php:100
+| /work/tests/Unit/src/Messenger/Listener/ResetServicesListenerTest.php:27
+| 
+| ERRORS!
+| Tests: 1, Assertions: 0, Errors: 1.
+| PHP 8.5.13 on Linux x86_64
+| symfony/dependency-injection label=v8.1.14 reference=de4c64190ee32fc675cb06db39866ae2309818ad path=/work/vendor/symfony/dependency-injection
+| bref/symfony-messenger label=1.4.2 reference=9e6ac58a5c49cfc97ab659393a55260b816f521e path=/work/vendor/bref/symfony-messenger
+| phpunit/phpunit label=13.5.2 reference=5fc75256d15540c8f5d5400e0959ddda7054c582 path=/work/vendor/phpunit/phpunit
+| Symfony kernel 8.1.0-DEV
+| loaded /work/tests/Unit/src/Messenger/Listener/ResetServicesListenerTest.php sha256=fbc8584104bdac5d076f430f7f4e28366ee0e8f7472b514037c6d2a7433bed5b
+| loaded /work/tests/Stub/Kernel/FrameworkKernelStub.php sha256=a964d950714fda2d818cdab7cebfd4868f089f996132ddb5c0de62154e9cec79
+| loaded /work/vendor/symfony/dependency-injection/replay/HttpKernel/Kernel.php sha256=ce64d7a097e4c145793890147075083e63a2309cb4e3e242522fb4ce263b3dfb
+| loaded /work/vendor/bref/symfony-messenger/src/BrefMessengerBundle.php sha256=155ffd803f1f238f967547b2e63d92a64f368bf21272e2857f0b481fba8dc67d
+| loaded /work/vendor/symfony/dependency-injection/replay/FrameworkBundle/FrameworkBundle.php sha256=509b38b337d13ca951087577bcffc74c3d73d49adc0b607a03451b1720c2db39
+| loaded /work/bundle/EasyServerlessBundle.php sha256=cf5cfecd31d99c367873889ea9901bbb8e36fe3fd8c174ce2937f25bbaf25ec9
+| loaded /work/vendor/symfony/dependency-injection/ContainerBuilder.php sha256=6e685cea1bf8732ad6313d1f02ce2eb7ae41d1de3419cf560b3d92ef0d6f2f2d
+| loaded /work/tests/Fixture/config/framework_test.php sha256=5308b314466f08cc01b0182828eb3c1f7c60c42435d6f5df5b13cfbd045fd72e
+| loaded /work/vendor/symfony/dependency-injection/Kernel/Resources/config/services.php sha256=06968c07a6b72b9f8ba0c38427dc9e880b8617f65d288b82b62eca1ff6fd3855
+| loaded /work/vendor/symfony/dependency-injection/replay/FrameworkBundle/Resources/config/services.php sha256=80007090a95ba55fc6e3ad8718dabbb03501229c9a905f461c63d2b9db65a81e
+| loaded /work/vendor/symfony/dependency-injection/replay/Messenger/MessageBusInterface.php sha256=c80fc577ff2e73b13bd5d7c2ead7325e5882c6d9ef1ffecca958150f1843119f
+| loaded /work/src/Messenger/Listener/ResetServicesListener.php sha256=3e5fccb103c35b000df03c641b1639ba42c723ec38a967fe5b034ccfde2d7a2d
+| loaded /work/vendor/symfony/dependency-injection/replay/Messenger/MessageBus.php sha256=9331ba6c94fd2696cac4eb680af0dad33454c37983bbfee31cbc8d5d68f4f7cd
+| loaded /work/vendor/symfony/dependency-injection/replay/Messenger/Transport/Serialization/SerializerInterface.php sha256=db3b565443a40148366f6ce3ee51f36c3db58dc2fecebaa7d425d9e4cad0b5a8
+| loaded /work/vendor/symfony/dependency-injection/ServicesResetter.php sha256=42f6971fd6384bacb02e6a160f1d0533d2ecc36d6f6a7947c8a51b9b6ed8f9f9
+COMMITKIN_RESULTS {"passed":0,"failures":["EonX\\EasyServerless\\Tests\\Unit\\src\\Messenger\\Listener\\ResetServicesListenerTest::testItResetsServicesWithFrameworkServicesResetter EonX\\EasyServerless\\Tests\\Unit\\src\\Messenger\\Listener\\ResetServicesListenerTest::testItResetsServicesWithFrameworkServicesResetter\nTypeError: EonX\\EasyServerless\\Messenger\\Listener\\ResetServicesListener::__construct(): Argument #1 ($servicesResetter) must be of type Symfony\\Component\\HttpKernel\\DependencyInjection\\ServicesResetter, Symfony\\Component\\DependencyInjection\\ServicesResetter given, called in \/work\/var\/cache\/test\/ContainerBHLqoKM\/getResetServicesListenerService.php on line 23\n\n\/work\/src\/Messenger\/Listener\/ResetServicesListener.php:14\n\/work\/var\/cache\/test\/ContainerBHLqoKM\/getResetServicesListenerService.php:23\n\/work\/var\/cache\/test\/ContainerBHLqoKM\/EonX_EasyServerless_Tests_Stub_Kernel_FrameworkKernelStubTestDebugContainer.php:141\n\/work\/vendor\/symfony\/dependency-injection\/Container.php:404\n\/work\/vendor\/symfony\/dependency-injection\/Argument\/ServiceLocator.php:36\n\/work\/vendor\/symfony\/dependency-injection\/replay\/FrameworkBundle\/Test\/TestContainer.php:100\n\/work\/tests\/Unit\/src\/Messenger\/Listener\/ResetServicesListenerTest.php:27"]}
+
+Proposed merge retry
+COMMITKIN_PACKAGE {"artifact":"de4c64190ee32fc675cb06db39866ae2309818ad758b3ad7404067d8497fbeda","installed":"de4c64190ee32fc675cb06db39866ae2309818ad758b3ad7404067d8497fbeda","selected_version":"v8.1.14","dependencies":"9bb44ee347f6cb6c116866b38fafe34e2393f2394491d9bb0767dbfd63284a03"}
+COMMITKIN_TEST_START
+| PHPUnit 13.5.2 by Sebastian Bergmann and contributors.
+| 
+| Runtime:       PHP 8.5.13
+| Configuration: /work/phpunit.xml
+| 
+| E                                                                   1 / 1 (100%)
+| 
+| Time: 00:00.194, Memory: 40.50 MB
+| 
+| There was 1 error:
+| 
+| 1) EonX\EasyServerless\Tests\Unit\src\Messenger\Listener\ResetServicesListenerTest::testItResetsServicesWithFrameworkServicesResetter
+| TypeError: EonX\EasyServerless\Messenger\Listener\ResetServicesListener::__construct(): Argument #1 ($servicesResetter) must be of type Symfony\Component\HttpKernel\DependencyInjection\ServicesResetter, Symfony\Component\DependencyInjection\ServicesResetter given, called in /work/var/cache/test/ContainerBHLqoKM/getResetServicesListenerService.php on line 23
+| 
+| /work/src/Messenger/Listener/ResetServicesListener.php:14
+| /work/var/cache/test/ContainerBHLqoKM/getResetServicesListenerService.php:23
+| /work/var/cache/test/ContainerBHLqoKM/EonX_EasyServerless_Tests_Stub_Kernel_FrameworkKernelStubTestDebugContainer.php:141
+| /work/vendor/symfony/dependency-injection/Container.php:404
+| /work/vendor/symfony/dependency-injection/Argument/ServiceLocator.php:36
+| /work/vendor/symfony/dependency-injection/replay/FrameworkBundle/Test/TestContainer.php:100
+| /work/tests/Unit/src/Messenger/Listener/ResetServicesListenerTest.php:27
+| 
+| ERRORS!
+| Tests: 1, Assertions: 0, Errors: 1.
+| PHP 8.5.13 on Linux x86_64
+| symfony/dependency-injection label=v8.1.14 reference=de4c64190ee32fc675cb06db39866ae2309818ad path=/work/vendor/symfony/dependency-injection
+| bref/symfony-messenger label=1.4.2 reference=9e6ac58a5c49cfc97ab659393a55260b816f521e path=/work/vendor/bref/symfony-messenger
+| phpunit/phpunit label=13.5.2 reference=5fc75256d15540c8f5d5400e0959ddda7054c582 path=/work/vendor/phpunit/phpunit
+| Symfony kernel 8.1.0-DEV
+| loaded /work/tests/Unit/src/Messenger/Listener/ResetServicesListenerTest.php sha256=fbc8584104bdac5d076f430f7f4e28366ee0e8f7472b514037c6d2a7433bed5b
+| loaded /work/tests/Stub/Kernel/FrameworkKernelStub.php sha256=a964d950714fda2d818cdab7cebfd4868f089f996132ddb5c0de62154e9cec79
+| loaded /work/vendor/symfony/dependency-injection/replay/HttpKernel/Kernel.php sha256=ce64d7a097e4c145793890147075083e63a2309cb4e3e242522fb4ce263b3dfb
+| loaded /work/vendor/bref/symfony-messenger/src/BrefMessengerBundle.php sha256=155ffd803f1f238f967547b2e63d92a64f368bf21272e2857f0b481fba8dc67d
+| loaded /work/vendor/symfony/dependency-injection/replay/FrameworkBundle/FrameworkBundle.php sha256=509b38b337d13ca951087577bcffc74c3d73d49adc0b607a03451b1720c2db39
+| loaded /work/bundle/EasyServerlessBundle.php sha256=cf5cfecd31d99c367873889ea9901bbb8e36fe3fd8c174ce2937f25bbaf25ec9
+| loaded /work/vendor/symfony/dependency-injection/ContainerBuilder.php sha256=6e685cea1bf8732ad6313d1f02ce2eb7ae41d1de3419cf560b3d92ef0d6f2f2d
+| loaded /work/tests/Fixture/config/framework_test.php sha256=5308b314466f08cc01b0182828eb3c1f7c60c42435d6f5df5b13cfbd045fd72e
+| loaded /work/vendor/symfony/dependency-injection/Kernel/Resources/config/services.php sha256=06968c07a6b72b9f8ba0c38427dc9e880b8617f65d288b82b62eca1ff6fd3855
+| loaded /work/vendor/symfony/dependency-injection/replay/FrameworkBundle/Resources/config/services.php sha256=80007090a95ba55fc6e3ad8718dabbb03501229c9a905f461c63d2b9db65a81e
+| loaded /work/vendor/symfony/dependency-injection/replay/Messenger/MessageBusInterface.php sha256=c80fc577ff2e73b13bd5d7c2ead7325e5882c6d9ef1ffecca958150f1843119f
+| loaded /work/src/Messenger/Listener/ResetServicesListener.php sha256=3e5fccb103c35b000df03c641b1639ba42c723ec38a967fe5b034ccfde2d7a2d
+| loaded /work/vendor/symfony/dependency-injection/replay/Messenger/MessageBus.php sha256=9331ba6c94fd2696cac4eb680af0dad33454c37983bbfee31cbc8d5d68f4f7cd
+| loaded /work/vendor/symfony/dependency-injection/replay/Messenger/Transport/Serialization/SerializerInterface.php sha256=db3b565443a40148366f6ce3ee51f36c3db58dc2fecebaa7d425d9e4cad0b5a8
+| loaded /work/vendor/symfony/dependency-injection/ServicesResetter.php sha256=42f6971fd6384bacb02e6a160f1d0533d2ecc36d6f6a7947c8a51b9b6ed8f9f9
+COMMITKIN_RESULTS {"passed":0,"failures":["EonX\\EasyServerless\\Tests\\Unit\\src\\Messenger\\Listener\\ResetServicesListenerTest::testItResetsServicesWithFrameworkServicesResetter EonX\\EasyServerless\\Tests\\Unit\\src\\Messenger\\Listener\\ResetServicesListenerTest::testItResetsServicesWithFrameworkServicesResetter\nTypeError: EonX\\EasyServerless\\Messenger\\Listener\\ResetServicesListener::__construct(): Argument #1 ($servicesResetter) must be of type Symfony\\Component\\HttpKernel\\DependencyInjection\\ServicesResetter, Symfony\\Component\\DependencyInjection\\ServicesResetter given, called in \/work\/var\/cache\/test\/ContainerBHLqoKM\/getResetServicesListenerService.php on line 23\n\n\/work\/src\/Messenger\/Listener\/ResetServicesListener.php:14\n\/work\/var\/cache\/test\/ContainerBHLqoKM\/getResetServicesListenerService.php:23\n\/work\/var\/cache\/test\/ContainerBHLqoKM\/EonX_EasyServerless_Tests_Stub_Kernel_FrameworkKernelStubTestDebugContainer.php:141\n\/work\/vendor\/symfony\/dependency-injection\/Container.php:404\n\/work\/vendor\/symfony\/dependency-injection\/Argument\/ServiceLocator.php:36\n\/work\/vendor\/symfony\/dependency-injection\/replay\/FrameworkBundle\/Test\/TestContainer.php:100\n\/work\/tests\/Unit\/src\/Messenger\/Listener\/ResetServicesListenerTest.php:27"]}
